@@ -1,7 +1,7 @@
 {
   "name": "hardhat-javascript-starter",
   "scripts": {
-    "build": "npx thirdweb@latest detect",
+    "build": "node init && npx thirdweb@latest detect",
     "deploy": "npx thirdweb@latest deploy",
     "publish": "npx thirdweb@latest publish"
   },
